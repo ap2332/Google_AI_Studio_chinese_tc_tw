@@ -2,11 +2,11 @@
 // @name         Google AI Studio 中文介面
 // @name:zh-CN   Google AI Studio 中文界面
 // @namespace    https://github.com/ap2332/Google_AI_Studio_chinese_tc_tw
-// @version      1.0.1
+// @version      1.0.2
 // @description  將 Google AI Studio 常用介面翻譯成繁體中文（台灣）或簡體中文（中國）。
 // @description:zh-CN 将 Google AI Studio 常用界面翻译成繁体中文（台湾）或简体中文（中国）。
 // @author       ap2332 & Codex
-// @license      FSFAP
+// @license      Apache-2.0 with No Attribution additional permission
 // @homepageURL  https://github.com/ap2332/Google_AI_Studio_chinese_tc_tw
 // @supportURL   https://github.com/ap2332/Google_AI_Studio_chinese_tc_tw/issues
 // @downloadURL  https://raw.githubusercontent.com/ap2332/Google_AI_Studio_chinese_tc_tw/main/google-ai-studio-zh.user.js
@@ -19,9 +19,8 @@
 // @grant        GM_registerMenuCommand
 // ==/UserScript==
 
-// Copying and distribution of this file, with or without modification,
-// are permitted in any medium without royalty. This file is offered as-is,
-// without any warranty.
+// Licensed under Apache 2.0 with the No Attribution additional permission.
+// https://github.com/ap2332/Google_AI_Studio_chinese_tc_tw/blob/main/LICENSE.md
 
 (() => {
   'use strict';
@@ -289,6 +288,124 @@ Notifications|通知|通知
   const dictionaries = makeDictionary(labels);
   const workspaceDictionaries = makeDictionary(workspaceLabels);
 
+  const promptDictionary = makeDictionary(`
+Model selection|選擇模型|选择模型
+Search for a model or agent|搜尋模型或代理|搜索模型或智能体
+Search for a model or agent...|搜尋模型或代理…|搜索模型或智能体…
+All|全部|全部
+Images|圖片|图像
+Video|影片|视频
+Audio|音訊|音频
+Music|音樂|音乐
+Agents|代理|智能体
+New|新推出|新推出
+Paid|付費|付费
+Free|免費|免费
+Frontier-level intelligence with fast end-to-end task completion across complex software engineering, analytical, and science workflows.|具備前沿智慧，可快速完成複雜的軟體工程、分析與科學工作流程。|具备前沿智能，可快速完成复杂的软件工程、分析和科学工作流。
+An efficient model with cutting-edge intelligence for fast, dependable execution across coding, agentic workflows, and multimodal knowledge work.|兼具效率與先進智慧的模型，可快速、可靠地處理程式開發、代理工作流程與多模態知識工作。|兼具效率和先进智能的模型，可快速、可靠地处理编程、智能体工作流和多模态知识工作。
+Our most intelligent frontier model built for sustained long-horizon agentic tasks across coding, knowledge work, and science.|我們最智慧的前沿模型，專為程式開發、知識工作及科學領域中需要長時間執行的代理任務打造。|我们最智能的前沿模型，专为编程、知识工作和科学领域中需要长时间执行的智能体任务打造。
+Input:|輸入：|输入：
+Output:|輸出：|输出：
+Release date:|發布日期：|发布日期：
+Default|預設|默认
+Add stop sequence|新增停止序列|添加停止序列
+Add stop...|新增停止序列…|添加停止序列…
+Add stop…|新增停止序列…|添加停止序列…
+Up to|上限為|上限为
+  `.trim().split('\n'));
+
+  const billingDictionary = makeDictionary(`
+Gemini 4 Neon needs a Google AI plan or a Gemini API key.|使用 Gemini 4 Neon 需要訂閱 Google AI 方案或取得 Gemini API 金鑰。|使用 Gemini 4 Neon 需要订阅 Google AI 方案或获取 Gemini API 密钥。
+Do more in AI Studio|在 AI Studio 中使用更多功能|在 AI Studio 中使用更多功能
+Google AI plan · Monthly subscription|Google AI 方案 · 月訂閱|Google AI 方案 · 按月订阅
+Google AI plan|Google AI 方案|Google AI 方案
+Monthly subscription|月訂閱|按月订阅
+Higher plan limits in AI Studio|AI Studio 提供更高的方案用量上限|AI Studio 提供更高的方案用量上限
+Higher plan limits|更高的方案用量上限|更高的方案用量上限
+in AI Studio|適用於 AI Studio|适用于 AI Studio
+Premium models like Nano Banana and Omni|使用 Nano Banana、Omni 等進階模型|使用 Nano Banana、Omni 等高级模型
+Premium models|進階模型|高级模型
+like Nano Banana and Omni|例如 Nano Banana 和 Omni|例如 Nano Banana 和 Omni
+More from Google Gemini App, Flow, Gemini Notebook|使用 Gemini App、Flow 和 Gemini Notebook 等更多 Google 服務|使用 Gemini App、Flow 和 Gemini Notebook 等更多 Google 服务
+More from Google|更多 Google 服務|更多 Google 服务
+One monthly price simple and predictable|每月固定費用，容易掌握支出|每月固定费用，便于掌握支出
+One monthly price|每月固定費用|每月固定费用
+simple and predictable|支出簡單明瞭|支出清晰可预期
+Get a Google AI plan|訂閱 Google AI 方案|订阅 Google AI 方案
+Build with Gemini anywhere|在各種環境中使用 Gemini 開發|在各种环境中使用 Gemini 开发
+Gemini API key · Pay as you go|Gemini API 金鑰 · 按用量計費|Gemini API 密钥 · 按量付费
+Gemini API key|Gemini API 金鑰|Gemini API 密钥
+Pay as you go|按用量計費|按量付费
+Same key, everywhere AI Studio and your own apps|在 AI Studio 與自有應用程式中共用一組金鑰|在 AI Studio 和自有应用中共用一组密钥
+Same key, everywhere|共用同一組金鑰|共用同一组密钥
+AI Studio and your own apps|適用於 AI Studio 與你的應用程式|适用于 AI Studio 和你的应用
+Every model & agent Gemini Live and Antigravity Agent|使用所有模型與代理，包括 Gemini Live 和 Antigravity Agent|使用所有模型和智能体，包括 Gemini Live 和 Antigravity Agent
+Every model & agent|所有模型與代理|所有模型和智能体
+Gemini Live and Antigravity Agent|Gemini Live 和 Antigravity Agent|Gemini Live 和 Antigravity Agent
+Higher rate limits that scale with your API usage tier|更高的速率限制，並隨 API 用量級別提高|更高的速率限制，并随 API 用量等级提高
+Higher rate limits|更高的速率限制|更高的速率限制
+that scale with your API usage tier|隨 API 用量級別提高|随 API 用量等级提高
+Built for production with paid-tier service terms|適用於正式營運環境，採用付費級別服務條款|适用于生产环境，采用付费级别服务条款
+Built for production|適用於正式營運環境|适用于生产环境
+with paid-tier service terms|適用付費級別服務條款|适用付费级别服务条款
+Set up API billing|設定 API 帳單|设置 API 结算
+  `.trim().split('\n'));
+
+  const historyDictionary = makeDictionary(`
+All|全部|全部
+My files|我的檔案|我的文件
+Shared|已分享|已共享
+Name|名稱|名称
+Updated|更新時間|更新时间
+You don't have any prompts yet.|你目前沒有提示詞。|你目前没有提示词。
+You don’t have any prompts yet.|你目前沒有提示詞。|你目前没有提示词。
+New chat prompt|新增對話提示詞|新建聊天提示词
+  `.trim().split('\n'));
+
+  const appsDictionary = makeDictionary(`
+Apps|應用程式|应用
+Gemini 4 Neon is here|Gemini 4 Neon 現已推出|Gemini 4 Neon 现已推出
+Build your ideas with Gemini|實現你的構想（使用 Gemini）|实现你的创意（使用 Gemini）
+Describe an app and let Gemini do the rest|描述你想做的應用程式，其餘交給 Gemini|描述你想做的应用，其余交给 Gemini
+Default mode|預設模式|默认模式
+I'm feeling lucky|試試手氣|手气不错
+I’m feeling lucky|試試手氣|手气不错
+Build an Android app|建立 Android 應用程式|构建 Android 应用
+Sort, score & decide|排序、評分與決策|排序、评分与决策
+Live translation|即時翻譯|实时翻译
+Create playable worlds|建立可遊玩的世界|创建可游玩的世界
+Google Maps|Google 地圖|Google 地图
+Shared with me|與我分享|与我共享
+Gallery apps|展示區應用程式|展示区应用
+Browse all|瀏覽全部|浏览全部
+By you|由你建立|由你创建
+Recents|最近使用|最近使用
+By others|由他人建立|由他人创建
+Search for an app|搜尋應用程式|搜索应用
+No apps yet. As you build and view apps, they'll appear here.|目前沒有應用程式。你建立或瀏覽的應用程式會顯示在這裡。|目前没有应用。你创建或浏览的应用会显示在这里。
+No apps yet. As you build and view apps, they’ll appear here.|目前沒有應用程式。你建立或瀏覽的應用程式會顯示在這裡。|目前没有应用。你创建或浏览的应用会显示在这里。
+Search across hundreds of apps created using Gemini models on AI Studio...|搜尋數百個在 AI Studio 使用 Gemini 模型建立的應用程式…|搜索数百个在 AI Studio 使用 Gemini 模型创建的应用…
+Search across hundreds of apps created using Gemini models on AI Studio…|搜尋數百個在 AI Studio 使用 Gemini 模型建立的應用程式…|搜索数百个在 AI Studio 使用 Gemini 模型创建的应用…
+All apps|所有應用程式|所有应用
+App & Website Templates|應用程式與網站範本|应用和网站模板
+Managed Agents|代管代理|托管智能体
+Games and Visualizations|遊戲與視覺化|游戏与可视化
+Games and Visualization|遊戲與視覺化|游戏与可视化
+Frontier-level intelligence with a significant improvement in task completion time.|具備前沿智慧，可大幅縮短完成任務所需的時間。|具备前沿智能，可显著缩短完成任务所需的时间。
+Build with Gemini 4 Neon|使用 Gemini 4 Neon 開發|使用 Gemini 4 Neon 构建应用
+Build a habit tracker with streaks and daily reminders|建立能記錄連續達成天數並提供每日提醒的習慣追蹤工具|构建可记录连续达标天数并提供每日提醒的习惯追踪工具
+  `.trim().split('\n'));
+
+  const apiDictionary = makeDictionary(`
+Can't find your API keys here?|找不到你的 API 金鑰嗎？|找不到你的 API 密钥？
+Can’t find your API keys here?|找不到你的 API 金鑰嗎？|找不到你的 API 密钥？
+This list only shows API keys for projects imported into Google AI Studio. Import other projects to manage their associated API Keys. You can also create a new API Key above.|此清單只顯示已匯入 Google AI Studio 的專案所使用的 API 金鑰。若要管理其他專案的金鑰，請先匯入該專案。你也可以在上方建立新的 API 金鑰。|此列表仅显示已导入 Google AI Studio 的项目所使用的 API 密钥。如需管理其他项目的密钥，请先导入该项目。你也可以在上方创建新的 API 密钥。
+This list only shows API keys for projects imported into Google AI Studio.|此清單只顯示已匯入 Google AI Studio 的專案所使用的 API 金鑰。|此列表仅显示已导入 Google AI Studio 的项目所使用的 API 密钥。
+Import other projects to manage their associated API Keys.|若要管理其他專案的金鑰，請先匯入該專案。|如需管理其他项目的密钥，请先导入该项目。
+You can also create a new API Key above.|你也可以在上方建立新的 API 金鑰。|你也可以在上方创建新的 API 密钥。
+Import projects|匯入專案|导入项目
+  `.trim().split('\n'));
+
   const storageKey = 'interfaceLocale';
   let locale = GM_getValue(storageKey, 'zh-TW');
   if (!Object.hasOwn(dictionaries, locale) && locale !== 'original') {
@@ -305,6 +422,7 @@ Notifications|通知|通知
     'ms-app-card', 'ms-markdown', '.markdown', '.monaco-editor', '.cm-editor',
     '.markdown-body', '.chat-message', '.model-response', '.user-message',
     '[data-message-role]', '[data-turn-role]', '[data-author-role]', '[role="log"]',
+    '[data-user-content]', 'ms-app-preview', 'ms-app-code-editor',
   ].join(', ');
   const editor = '[contenteditable]:not([contenteditable="false"]), textarea, input, [role="textbox"]';
   const label = [
@@ -323,12 +441,71 @@ Notifications|通知|通知
   const workspaceChrome = [
     'nav', 'aside', '[role="navigation"]', '[role="complementary"]',
     'ms-sidebar', 'ms-nav', 'ms-run-settings', 'ms-prompt-run-settings',
-    'ms-model-selector', 'ms-tools-settings', '[role="listbox"]', '.cdk-overlay-pane',
+    'ms-model-selector', 'ms-tools-settings', '[role="listbox"]', '[role="dialog"]',
+    'dialog', '.cdk-overlay-pane',
   ].join(', ');
   const attributes = ['aria-label', 'title', 'placeholder', 'aria-placeholder', 'data-placeholder'];
   const placeholderAttributes = new Set(['placeholder', 'aria-placeholder', 'data-placeholder']);
   const originalText = new WeakMap();
   const originalAttributes = new WeakMap();
+  const appHeadingParts = makeDictionary([
+    'Build|實現|实现',
+    'your ideas|你的構想|你的创意',
+    'with Gemini|（使用 Gemini）|（使用 Gemini）',
+    'your ideas with Gemini|你的構想（使用 Gemini）|你的创意（使用 Gemini）',
+    'Build your ideas|實現你的構想|实现你的创意',
+  ]);
+  const appHeading = 'build your ideas with gemini';
+  const appHeadingSelector = 'h1, h2, [role="heading"]';
+  const appsPath = /^\/apps(?:\/|$)/;
+
+  function sourceText(node) {
+    const saved = originalText.get(node);
+    return saved?.applied === node.data ? saved.original : node.data;
+  }
+
+  function splitAppHeading(element, key, page) {
+    if (!page.apps || !appHeadingParts[locale]?.has(key)) return;
+    const heading = element.closest(appHeadingSelector);
+    if (!heading) return;
+    const walker = document.createTreeWalker(heading, NodeFilter.SHOW_TEXT);
+    const parts = [];
+    for (let node = walker.nextNode(); node; node = walker.nextNode()) {
+      if (!node.parentElement.closest(excluded)) parts.push(sourceText(node));
+    }
+    if (normalize(parts.join(' ')) === appHeading) return appHeadingParts[locale].get(key);
+  }
+
+  const months = ['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'];
+
+  function modelMetadata(value) {
+    const input = locale === 'zh-TW' ? '輸入' : '输入';
+    const output = locale === 'zh-TW' ? '輸出' : '输出';
+    if (/^(?:\/\s*)?(?:input|output):\s*\$[0-9.,]+(?:\s*\/\s*(?:output:\s*\$[0-9.,]+)?)?$/i.test(value)) {
+      return value.replace(/input:\s*/gi, input + '：').replace(/output:\s*/gi, output + '：');
+    }
+
+    const date = value.match(/^release date:\s*([a-z]{3}) (\d{1,2}), (\d{4})$/i);
+    if (date) {
+      const month = months.indexOf(date[1].toLowerCase()) + 1;
+      if (month) {
+        const label = locale === 'zh-TW' ? '發布日期' : '发布日期';
+        return label + '：' + date[3] + ' 年 ' + month + ' 月 ' + date[2] + ' 日';
+      }
+    }
+
+    const limits = value.match(/^up to ([\d,]+)\. responses beyond ([\d,]+) tokens continue automatically in multiple parts, so they take longer\.$/i);
+    if (limits) {
+      const [, maximum, threshold] = limits;
+      return locale === 'zh-TW'
+        ? '上限為 ' + maximum + '。超過 ' + threshold + ' 個權杖的回覆會自動分段繼續生成，因此需要較長時間。'
+        : '上限为 ' + maximum + '。超过 ' + threshold + ' 个令牌的回复会自动分段继续生成，因此需要更长时间。';
+    }
+  }
+
+  function surfaceTranslation(key, page) {
+    return page.surface?.get(key) ?? page.billing?.get(key);
+  }
 
   function translated(value, translation) {
     if (!translation) return value;
@@ -343,23 +520,28 @@ Notifications|通知|通知
 
   function translateText(node, page) {
     const current = node.data;
-    const saved = originalText.get(node);
-    const original = saved?.applied === current ? saved.original : current;
+    const original = sourceText(node);
     const key = normalize(original);
     const primary = page.dictionary?.get(key);
     const secondary = page.workspaceDictionary?.get(key);
+    const surface = surfaceTranslation(key, page);
+    const metadata = page.prompt && page.dictionary ? modelMetadata(key) : undefined;
     let translation;
-    if (primary || secondary) {
+    let headingPart;
+    if (primary || secondary || surface || metadata || (page.apps && appHeadingParts[locale]?.has(key))) {
       const element = node.parentElement;
       if (element && !element.closest(editor) && !element.closest(dynamicLink)) {
-        if (primary && (element.closest(label) || (page.welcome && element.closest('p')))) {
+        headingPart = splitAppHeading(element, key, page);
+        translation = surface ?? metadata;
+        if (!translation && primary && (element.closest(label) || (page.welcome && element.closest('p')))) {
           translation = primary;
-        } else if (secondary && eligibleWorkspace(element, page)) {
+        }
+        if (!translation && secondary && eligibleWorkspace(element, page)) {
           translation = secondary;
         }
       }
     }
-    const next = translated(original, translation);
+    const next = headingPart ?? translated(original, translation);
     if (next !== current) node.data = next;
     if (next === original) originalText.delete(node);
     else originalText.set(node, { original, applied: next });
@@ -378,15 +560,16 @@ Notifications|通知|通知
       const key = normalize(original);
       const primary = page.dictionary?.get(key);
       const secondary = page.workspaceDictionary?.get(key);
+      const surface = surfaceTranslation(key, page);
       let translation;
-      if ((primary || secondary) && !element.closest(dynamicLink)) {
+      if ((primary || secondary || surface) && !element.closest(dynamicLink)) {
         const editable = element.closest(editor);
         const workspace = eligibleWorkspace(element, page);
         // Angular 也會把提示字串放在編輯器的內層元素或外層容器。
         const eligible = placeholderAttributes.has(attribute)
-          ? editable || workspace
+          ? editable || workspace || surface
           : !editable || editable === element;
-        if (eligible) translation = primary ?? (workspace ? secondary : undefined);
+        if (eligible) translation = surface ?? primary ?? (workspace ? secondary : undefined);
       }
       const next = translated(original, translation);
       if (next !== current) element.setAttribute(attribute, next);
@@ -441,7 +624,15 @@ Notifications|通知|通知
   }
 
   function collect(records) {
+    const onAppsPage = appsPath.test(location.pathname);
     for (const record of records) {
+      // 建構頁的標題有時分段出現。新增或改寫一段時，重新檢查整個標題。
+      if (onAppsPage && record.type !== 'attributes') {
+        const element = record.target.nodeType === Node.ELEMENT_NODE
+          ? record.target : record.target.parentElement;
+        const heading = element?.closest(appHeadingSelector);
+        if (heading) enqueue(heading);
+      }
       if (record.type === 'childList') {
         for (const node of record.addedNodes) enqueue(node);
       } else {
@@ -469,8 +660,17 @@ Notifications|通知|通知
         pending.add(document.documentElement);
         lastPath = path;
       }
-      const workspace = /^\/(?:prompts|apps|api-keys|usage|projects)(?:\/|$)/.test(path);
+      const apps = appsPath.test(path);
+      const history = /^\/(?:prompts\/?$|prompts\/history(?:\/|$)|history(?:\/|$)|library(?:\/|$))/.test(path);
+      const prompt = /^\/prompts\//.test(path) && !history;
+      const api = /^\/(?:api-keys|apikey|projects)(?:\/|$)/.test(path);
+      const workspace = apps || history || prompt || api || /^\/usage(?:\/|$)/.test(path);
+      const scope = apps ? appsDictionary : history ? historyDictionary : prompt ? promptDictionary : api ? apiDictionary : undefined;
       const page = {
+        apps,
+        prompt,
+        surface: scope?.[locale],
+        billing: workspace ? billingDictionary[locale] : undefined,
         dictionary: supported ? dictionaries[locale] : undefined,
         workspaceDictionary: workspace ? workspaceDictionaries[locale] : undefined,
         welcome: path === '/' || path === '/welcome',
