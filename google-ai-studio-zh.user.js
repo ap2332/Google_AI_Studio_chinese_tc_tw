@@ -2,7 +2,7 @@
 // @name         Google AI Studio 中文介面
 // @name:zh-CN   Google AI Studio 中文界面
 // @namespace    https://github.com/ap2332/Google_AI_Studio_chinese_tc_tw
-// @version      1.0.0
+// @version      1.0.1
 // @description  將 Google AI Studio 常用介面翻譯成繁體中文（台灣）或簡體中文（中國）。
 // @description:zh-CN 将 Google AI Studio 常用界面翻译成繁体中文（台湾）或简体中文（中国）。
 // @author       ap2332 & Codex
@@ -36,6 +36,9 @@ Create new prompt|建立提示詞|创建提示词
 My prompts|我的提示詞|我的提示词
 Prompt history|提示詞記錄|提示词历史
 Chat history|對話記錄|聊天记录
+History|記錄|历史记录
+Gallery|展示區|展示区
+Learn more|瞭解詳情|了解详情
 Recent prompts|最近的提示詞|最近的提示词
 Temporary chat|暫時對話|临时聊天
 Stream|即時串流|实时流式传输
@@ -109,6 +112,8 @@ Enter a prompt here|在這裡輸入提示詞|在此输入提示词
 Enter a prompt...|輸入提示詞…|输入提示词…
 Write a prompt|撰寫提示詞|编写提示词
 Start typing a prompt|開始輸入提示詞|开始输入提示词
+Start typing a prompt to see what our models can do|輸入提示詞，看看模型能做什麼|输入提示词，看看模型能做什么
+Optional tone and style instructions for the model|可選填給模型的回覆語氣與風格指令|可选填给模型的回复语气和风格指令
 Describe your app idea|描述你的應用程式構想|描述你的应用创意
 Temperature|溫度|温度
 Top P|Top P 採樣|Top P 采样
@@ -215,13 +220,74 @@ For developers|適合程式開發者|适合程序开发者
 For learners|適合學習者|适合学习者
   `.trim().split('\n');
 
-  const dictionaries = { 'zh-TW': new Map(), 'zh-CN': new Map() };
+  // Google AI Studio 也以一般元素呈現側欄分組、設定和空白對話的介紹。
+  // 在工作區範圍內比對完整字串，讓這些元素也能套用詞表。
+  const workspaceLabels = `
+Explore|探索|探索
+Build|建構|构建
+Manage|管理|管理
+History|記錄|历史记录
+Gallery|展示區|展示区
+Build with Gemini 4 Hydrogen|使用 Gemini 4 Hydrogen 開發|使用 Gemini 4 Hydrogen 构建应用
+Build with Gemini 4 Carbon|使用 Gemini 4 Carbon 開發|使用 Gemini 4 Carbon 构建应用
+Build with Gemini 4 Neon|使用 Gemini 4 Neon 開發|使用 Gemini 4 Neon 构建应用
+Build with|使用|使用
+Cutting-edge intelligence, with speed and efficiency for everyday coding and agentic workflows.|為日常程式開發與代理工作流程提供先進的智慧、高速的處理與高效率。|为日常编程与智能体工作流提供先进的智能、高速的处理与高效率。
+Review my code before I ship it|發布前幫我審查程式碼|发布前帮我审查代码
+Find the errors in my hospital bill|找出我的醫院帳單有哪些錯誤|找出我的医院账单有哪些错误
+Should my next car be an EV or a hybrid|我的下一台車該選電動車還是油電車|我的下一辆车该选电动车还是混合动力车
+Spot the red flags in my apartment lease|找出我租屋合約裡需要留意的條款|找出我的租房合同中需要留意的条款
+Learn more|瞭解詳情|了解详情
+Interactive Data Dashboard|互動式資料儀表板|交互式数据仪表板
+E-commerce Landing Page|電商登陸頁|电商落地页
+Event Landing Page|活動登陸頁|活动落地页
+Unlock Gemini 4 Neon|解鎖 Gemini 4 Neon|解锁 Gemini 4 Neon
+Access to higher quota, our latest models, and more.|享有更高的使用配額、最新的模型與其他功能。|享有更高的使用配额、最新的模型及其他功能。
+An efficient model with cutting-edge intelligence for fast, dependable execution across coding, agentic workflows, and multimodal knowledge work.|兼具效率與先進智慧的模型，可快速、可靠地處理程式開發、代理工作流程與多模態知識工作。|兼具效率和先进智能的模型，可快速、可靠地处理编程、智能体工作流和多模态知识工作。
+Optional tone and style instructions for the model|可選填給模型的回覆語氣與風格指令|可选填给模型的回复语气和风格指令
+Start typing a prompt to see what our models can do|輸入提示詞，看看模型能做什麼|输入提示词，看看模型能做什么
+High|高|高
+Medium|中|中
+Low|低|低
+Minimal|最低|最低
+Tools|工具|工具
+Structured output|結構化輸出|结构化输出
+Structured outputs|結構化輸出|结构化输出
+Code execution|程式碼執行|代码执行
+Function calling|函式呼叫|函数调用
+Grounding with Google Search|以 Google 搜尋結果為依據|使用 Google 搜索结果作为依据
+Source:|來源：|来源：
+Source|來源|来源
+Google Search|Google 搜尋|Google 搜索
+URL context|網址內容|网址上下文
+Advanced settings|進階設定|高级设置
+Thinking level|思考層級|思考等级
+Thinking budget|思考預算|思考预算
+Temperature|溫度|温度
+Top P|Top P 採樣|Top P 采样
+Top K|Top K 採樣|Top K 采样
+Media resolution|媒體解析度|媒体分辨率
+Output length|輸出長度|输出长度
+Safety settings|安全設定|安全设置
+Show thinking|顯示思考過程|显示思考过程
+Notifications|通知|通知
+  `.trim().split('\n');
+
   const normalize = (text) => text.trim().replace(/\s+/g, ' ').toLowerCase();
-  for (const row of labels) {
-    const [original, traditional, simplified] = row.split('|');
-    dictionaries['zh-TW'].set(normalize(original), traditional);
-    dictionaries['zh-CN'].set(normalize(original), simplified);
+
+  function makeDictionary(rows) {
+    const dictionaries = { 'zh-TW': new Map(), 'zh-CN': new Map() };
+    for (const row of rows) {
+      const [original, traditional, simplified] = row.split('|');
+      const key = normalize(original);
+      dictionaries['zh-TW'].set(key, traditional);
+      dictionaries['zh-CN'].set(key, simplified);
+    }
+    return dictionaries;
   }
+
+  const dictionaries = makeDictionary(labels);
+  const workspaceDictionaries = makeDictionary(workspaceLabels);
 
   const storageKey = 'interfaceLocale';
   let locale = GM_getValue(storageKey, 'zh-TW');
@@ -243,44 +309,63 @@ For learners|適合學習者|适合学习者
   const editor = '[contenteditable]:not([contenteditable="false"]), textarea, input, [role="textbox"]';
   const label = [
     'button', 'summary', 'label', 'legend', 'option', 'th', 'h1', 'h2', 'h3', 'h4',
-    'h5', 'h6', '[role="heading"]', '[role="button"]', '[role="switch"]',
+    'h5', 'h6', '[role="heading"]', '[role="button"]', '[role="switch"]', '[role="combobox"]',
     '[role="checkbox"]', '[role="tab"]', '[role="menuitem"]', '[role="menuitemradio"]',
     '[role="menuitemcheckbox"]', '[role="option"]', '[role="tooltip"]',
-    'mat-slide-toggle', 'mat-checkbox', 'mat-label', 'mat-option',
+    'mat-slide-toggle', 'mat-checkbox', 'mat-label', 'mat-option', 'mat-select',
     '.mat-mdc-tooltip', 'a[href]',
   ].join(', ');
   const dynamicLink = [
-    'a[href*="/prompts/"]:not([href*="/prompts/new_"])',
-    'a[href*="/apps/"]:not([href*="/apps/bundled/"])',
+    'a[href*="/prompts/"]:not([href*="/prompts/new_"]):not([href$="/prompts/history"])',
+    'a[href*="/apps/"]:not([href*="/apps/bundled/"]):not([href$="/apps/gallery"])',
     'a[href*="drive.google.com"]',
+  ].join(', ');
+  const workspaceChrome = [
+    'nav', 'aside', '[role="navigation"]', '[role="complementary"]',
+    'ms-sidebar', 'ms-nav', 'ms-run-settings', 'ms-prompt-run-settings',
+    'ms-model-selector', 'ms-tools-settings', '[role="listbox"]', '.cdk-overlay-pane',
   ].join(', ');
   const attributes = ['aria-label', 'title', 'placeholder', 'aria-placeholder', 'data-placeholder'];
   const placeholderAttributes = new Set(['placeholder', 'aria-placeholder', 'data-placeholder']);
   const originalText = new WeakMap();
   const originalAttributes = new WeakMap();
 
-  function translated(value, dictionary) {
-    const translation = dictionary?.get(normalize(value));
+  function translated(value, translation) {
     if (!translation) return value;
     const start = value.match(/^\s*/)[0];
     const end = value.match(/\s*$/)[0];
     return start + translation + end;
   }
 
-  function translateText(node, dictionary, welcome) {
-    const element = node.parentElement;
-    const eligible = dictionary && element && !element.closest(editor) &&
-      !element.closest(dynamicLink) && (element.closest(label) || (welcome && element.closest('p')));
+  function eligibleWorkspace(element, page) {
+    return page.workspace && (page.newChat || element.closest(workspaceChrome));
+  }
+
+  function translateText(node, page) {
     const current = node.data;
     const saved = originalText.get(node);
     const original = saved?.applied === current ? saved.original : current;
-    const next = eligible ? translated(original, dictionary) : original;
+    const key = normalize(original);
+    const primary = page.dictionary?.get(key);
+    const secondary = page.workspaceDictionary?.get(key);
+    let translation;
+    if (primary || secondary) {
+      const element = node.parentElement;
+      if (element && !element.closest(editor) && !element.closest(dynamicLink)) {
+        if (primary && (element.closest(label) || (page.welcome && element.closest('p')))) {
+          translation = primary;
+        } else if (secondary && eligibleWorkspace(element, page)) {
+          translation = secondary;
+        }
+      }
+    }
+    const next = translated(original, translation);
     if (next !== current) node.data = next;
     if (next === original) originalText.delete(node);
     else originalText.set(node, { original, applied: next });
   }
 
-  function translateAttributes(element, dictionary) {
+  function translateAttributes(element, page) {
     let saved = originalAttributes.get(element);
     for (const attribute of attributes) {
       const current = element.getAttribute(attribute);
@@ -290,11 +375,20 @@ For learners|適合學習者|适合学习者
       }
       const previous = saved?.get(attribute);
       const original = previous?.applied === current ? previous.original : current;
-      const editable = element.closest(editor);
-      const blockedLink = element.closest(dynamicLink);
-      const eligible = !blockedLink && (placeholderAttributes.has(attribute)
-        ? editable === element : !editable || editable === element);
-      const next = eligible ? translated(original, dictionary) : original;
+      const key = normalize(original);
+      const primary = page.dictionary?.get(key);
+      const secondary = page.workspaceDictionary?.get(key);
+      let translation;
+      if ((primary || secondary) && !element.closest(dynamicLink)) {
+        const editable = element.closest(editor);
+        const workspace = eligibleWorkspace(element, page);
+        // Angular 也會把提示字串放在編輯器的內層元素或外層容器。
+        const eligible = placeholderAttributes.has(attribute)
+          ? editable || workspace
+          : !editable || editable === element;
+        if (eligible) translation = primary ?? (workspace ? secondary : undefined);
+      }
+      const next = translated(original, translation);
       if (next !== current) element.setAttribute(attribute, next);
       if (next === original) {
         saved?.delete(attribute);
@@ -308,19 +402,18 @@ For learners|適合學習者|适合学习者
     }
   }
 
-  function scan(root, dictionary, welcome) {
+  function scan(root, page) {
     if (!root.isConnected) return;
     const element = root.nodeType === Node.ELEMENT_NODE ? root : root.parentElement;
     if (!element || element.closest(excluded)) return;
 
     if (root.nodeType === Node.TEXT_NODE) {
-      translateText(root, dictionary, welcome);
+      translateText(root, page);
       return;
     }
     if (root.nodeType !== Node.ELEMENT_NODE) return;
 
-    translateAttributes(root, dictionary);
-    if (root.matches(editor)) return;
+    translateAttributes(root, page);
     const walker = document.createTreeWalker(root, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT, {
       acceptNode(node) {
         return node.nodeType === Node.ELEMENT_NODE && node.matches(excluded)
@@ -328,8 +421,8 @@ For learners|適合學習者|适合学习者
       },
     });
     for (let node = walker.nextNode(); node; node = walker.nextNode()) {
-      if (node.nodeType === Node.TEXT_NODE) translateText(node, dictionary, welcome);
-      else translateAttributes(node, dictionary);
+      if (node.nodeType === Node.TEXT_NODE) translateText(node, page);
+      else translateAttributes(node, page);
     }
   }
 
@@ -376,13 +469,19 @@ For learners|適合學習者|适合学习者
         pending.add(document.documentElement);
         lastPath = path;
       }
-      const dictionary = supported ? dictionaries[locale] : undefined;
-      const welcome = path === '/' || path === '/welcome';
+      const workspace = /^\/(?:prompts|apps|api-keys|usage|projects)(?:\/|$)/.test(path);
+      const page = {
+        dictionary: supported ? dictionaries[locale] : undefined,
+        workspaceDictionary: workspace ? workspaceDictionaries[locale] : undefined,
+        welcome: path === '/' || path === '/welcome',
+        workspace,
+        newChat: /^\/prompts\/new_chat\/?$/.test(path),
+      };
       for (const node of pending) {
         // 若父節點已排定掃描，便不需再掃描同一個子樹。
         let ancestor = node.parentNode;
         while (ancestor && !pending.has(ancestor)) ancestor = ancestor.parentNode;
-        if (!ancestor) scan(node, dictionary, welcome);
+        if (!ancestor) scan(node, page);
       }
     } finally {
       pending.clear();
