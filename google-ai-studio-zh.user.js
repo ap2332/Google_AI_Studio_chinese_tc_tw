@@ -2,7 +2,7 @@
 // @name         Google AI Studio 中文介面
 // @name:zh-CN   Google AI Studio 中文界面
 // @namespace    https://github.com/ap2332/Google_AI_Studio_chinese_tc_tw
-// @version      1.0.2
+// @version      1.0.3
 // @description  將 Google AI Studio 常用介面翻譯成繁體中文（台灣）或簡體中文（中國）。
 // @description:zh-CN 将 Google AI Studio 常用界面翻译成繁体中文（台湾）或简体中文（中国）。
 // @author       ap2332 & Codex
@@ -88,6 +88,9 @@ Toggle sidebar|切換側欄|切换侧边栏
 Open sidebar|開啟側欄|打开侧边栏
 Close sidebar|關閉側欄|关闭侧边栏
 Open menu|開啟選單|打开菜单
+Open navigation menu|開啟導覽選單|打开导航菜单
+Skip to main content|跳到主要內容|跳转到主要内容
+What's new|最新消息|最新动态
 More options|更多選項|更多选项
 Run settings|執行設定|运行设置
 Toggle run settings|切換執行設定面板|切换运行设置面板
@@ -183,6 +186,7 @@ Copied|已複製|已复制
 Copy link|複製連結|复制链接
 Download|下載|下载
 Search|搜尋|搜索
+Search (Ctrl /)|搜尋（Ctrl /）|搜索（Ctrl /）
 Clear|清除|清除
 Refresh|重新整理|刷新
 Preview|預覽|预览
@@ -364,6 +368,43 @@ New chat prompt|新增對話提示詞|新建聊天提示词
 
   const appsDictionary = makeDictionary(`
 Apps|應用程式|应用
+Available on Google AI Pro & Ultra|Google AI Pro 和 Ultra 方案適用|适用于 Google AI Pro 和 Ultra 方案
+Generation mode|生成模式|生成模式
+Default|預設|默认
+Remix|改編|改编
+Create a game|建立遊戲|创建游戏
+Analyze docs & files|分析文件與檔案|分析文档和文件
+Run deep research|執行深度研究|开展深度研究
+Smart search & match|智慧搜尋與配對|智能搜索与匹配
+Three.js 3D scenes|Three.js 3D 場景|Three.js 3D 场景
+Build an XR Blocks app|建立 XR Blocks 應用程式|创建 XR Blocks 应用
+Google Drive|Google 雲端硬碟|Google 云端硬盘
+Google Sheets|Google 試算表|Google 表格
+Google Calendar|Google 日曆|Google 日历
+Google Docs|Google 文件|Google 文档
+Google Slides|Google 簡報|Google 幻灯片
+Google Tasks|Google 待辦事項|Google 任务
+Google Forms|Google 表單|Google 表单
+Contacts|聯絡人|联系人
+Convert text to speech|將文字轉成語音|将文本转换为语音
+Generate music|生成音樂|生成音乐
+Add database and auth|加入資料庫和身分驗證|添加数据库和身份验证
+Add a SQL database|加入 SQL 資料庫|添加 SQL 数据库
+Create & edit images|建立與編輯圖片|创建和编辑图像
+Add voice conversations|加入語音對話|添加语音对话
+Animate images into video|將圖片製作成影片|将图像制作成视频
+Use Google Search data|使用 Google 搜尋資料|使用 Google 搜索数据
+Use Google Maps data|使用 Google 地圖資料|使用 Google 地图数据
+Generate high-quality images|生成高品質圖片|生成高质量图像
+Add Gemini intelligence|加入 Gemini 智慧功能|添加 Gemini 智能功能
+Add a Gemini chatbot|加入 Gemini 聊天機器人|添加 Gemini 聊天机器人
+Generate video from text|從文字生成影片|从文本生成视频
+Control image aspect ratios|調整圖片長寬比|调整图像宽高比
+Analyze images|分析圖片|分析图像
+Add low-latency responses|加入低延遲回覆|添加低延迟响应
+Analyze video content|分析影片內容|分析视频内容
+Transcribe audio|轉錄音訊|转录音频
+Enable high thinking|啟用高思考層級|启用高思考等级
 Gemini 4 Neon is here|Gemini 4 Neon 現已推出|Gemini 4 Neon 现已推出
 Build your ideas with Gemini|實現你的構想（使用 Gemini）|实现你的创意（使用 Gemini）
 Describe an app and let Gemini do the rest|描述你想做的應用程式，其餘交給 Gemini|描述你想做的应用，其余交给 Gemini
@@ -394,6 +435,60 @@ Games and Visualization|遊戲與視覺化|游戏与可视化
 Frontier-level intelligence with a significant improvement in task completion time.|具備前沿智慧，可大幅縮短完成任務所需的時間。|具备前沿智能，可显著缩短完成任务所需的时间。
 Build with Gemini 4 Neon|使用 Gemini 4 Neon 開發|使用 Gemini 4 Neon 构建应用
 Build a habit tracker with streaks and daily reminders|建立能記錄連續達成天數並提供每日提醒的習慣追蹤工具|构建可记录连续达标天数并提供每日提醒的习惯追踪工具
+  `.trim().split('\n'));
+
+  const appEmptyDictionary = makeDictionary([
+    'No apps yet|目前沒有應用程式|目前没有应用',
+    'Build your first app or explore the Gallery for inspiration.|建立你的第一個應用程式，或瀏覽展示區尋找靈感。|创建你的第一个应用，或浏览展示区寻找灵感。',
+    'Create an app|建立應用程式|创建应用',
+    'Browse Gallery|瀏覽展示區|浏览展示区',
+  ]);
+
+  const rateDictionary = makeDictionary(`
+Gemini API Rate Limit|Gemini API 速率限制|Gemini API 速率限制
+Time Range|時間範圍|时间范围
+Last Hour|最近 1 小時|最近 1 小时
+1 Day|最近 1 天|最近 1 天
+7 Days|最近 7 天|最近 7 天
+28 Days|最近 28 天|最近 28 天
+90 Days|最近 90 天|最近 90 天
+This Month|本月|本月
+Rate limits by model|各模型的速率限制|各模型的速率限制
+All models|所有模型|所有模型
+Compare tiers|比較用量級別|比较用量等级
+Category|類別|类别
+RPM|每分鐘請求數（RPM）|每分钟请求数（RPM）
+TPM|每分鐘輸入權杖數（TPM）|每分钟输入令牌数（TPM）
+RPD|每日請求數（RPD）|每日请求数（RPD）
+Live API|即時互動 API|实时互动 API
+Unlimited|無上限|无上限
+See more|顯示更多|展开更多
+See less|收合|收起
+Peak usage trends|尖峰用量趨勢|峰值用量趋势
+Peak requests per minute (RPM)|每分鐘請求數峰值（RPM）|每分钟请求数峰值（RPM）
+Peak input tokens per minute (TPM)|每分鐘輸入權杖數峰值（TPM）|每分钟输入令牌数峰值（TPM）
+Peak requests per day (RPD)|每日請求數峰值（RPD）|每日请求数峰值（RPD）
+Peak requests per minute|每分鐘請求數峰值|每分钟请求数峰值
+Peak input tokens per minute|每分鐘輸入權杖數峰值|每分钟输入令牌数峰值
+Peak requests per day|每日請求數峰值|每日请求数峰值
+No data available|目前沒有資料|暂无数据
+Limit|上限|上限
+Below limit|低於上限|低于上限
+Free tier|免費級別|免费等级
+Free tier (Current)|免費級別（目前）|免费等级（当前）
+Tier 1|級別 1|等级 1
+Tier 2|級別 2|等级 2
+Tier 3|級別 3|等级 3
+Current|目前|当前
+Usage data may take up to 15 minutes to update.|用量資料最多可能需要 15 分鐘才會更新。|用量数据最多可能需要 15 分钟才会更新。
+Usage includes context caching and video understanding|用量包含情境快取與影片理解|用量包含上下文缓存和视频理解
+Reset chart|重設圖表|重置图表
+Rate limits documentation|速率限制說明文件|速率限制文档
+Search grounding|以搜尋結果為依據|使用搜索结果作为依据
+Map grounding|以地圖資料為依據|使用地图数据作为依据
+Search Grounding Requests per model family|各模型系列使用搜尋資料的請求數|各模型系列使用搜索数据的请求数
+Map Grounding Requests per model|各模型使用地圖資料的請求數|各模型使用地图数据的请求数
+Line|折線|折线
   `.trim().split('\n'));
 
   const apiDictionary = makeDictionary(`
@@ -449,7 +544,12 @@ Import projects|匯入專案|导入项目
   const originalText = new WeakMap();
   const originalAttributes = new WeakMap();
   const appHeadingParts = makeDictionary([
+    // 實際的 hero-word 標題以五個獨立 span 呈現。
     'Build|實現|实现',
+    'your|你的|你的',
+    'ideas|構想|创意',
+    'with|（使用 |（使用 ',
+    'Gemini|Gemini）|Gemini）',
     'your ideas|你的構想|你的创意',
     'with Gemini|（使用 Gemini）|（使用 Gemini）',
     'your ideas with Gemini|你的構想（使用 Gemini）|你的创意（使用 Gemini）',
@@ -503,8 +603,45 @@ Import projects|匯入專案|导入项目
     }
   }
 
-  function surfaceTranslation(key, page) {
-    return page.surface?.get(key) ?? page.billing?.get(key);
+  function rateMetadata(original, dictionary) {
+    const value = original.trim().replace(/\s+/g, ' ');
+    const simplified = locale === 'zh-CN';
+
+    const range = value.match(/^peak usage per model compared to its limit over (?:the )?last (hour|(?:\d+ )?(?:hours?|days?))$/i);
+    if (range) {
+      const amount = range[1].match(/\d+/)?.[0] ?? '1';
+      const unit = range[1].toLowerCase().includes('hour') ? (simplified ? '小时' : '小時') : '天';
+      return simplified
+        ? '比较最近 ' + amount + ' ' + unit + '内各模型的峰值用量与其上限'
+        : '比較最近 ' + amount + ' ' + unit + '內各模型的尖峰用量與各自的上限';
+    }
+
+    const unlimited = value.match(/^(\d[\d,.]*[kmb]?)\s*\/\s*unlimited$/i);
+    if (unlimited) return unlimited[1] + ' / ' + dictionary.get('unlimited');
+
+    const chart = value.match(/^(populate data for|no data available for) table,\s*"?line"?,\s*on chart,\s*"?([^"]+)"?$/i);
+    if (chart) {
+      const title = dictionary.get(normalize(chart[2]));
+      if (title) {
+        const action = chart[1].toLowerCase().startsWith('populate')
+          ? (simplified ? '加载数据表' : '載入資料表')
+          : (simplified ? '数据表暂无数据' : '資料表目前沒有資料');
+        return title + '，' + dictionary.get('line') + '，' + action;
+      }
+    }
+
+    const bounds = value.match(/^Data values on this chart range from a minimum of ([\d.,]+[kmb]?) to a maximum of ([\d.,]+[kmb]?)\.$/i);
+    if (bounds) {
+      return simplified
+        ? '此图表的数据最小值为 ' + bounds[1] + '，最大值为 ' + bounds[2] + '。'
+        : '此圖表的資料最小值為 ' + bounds[1] + '，最大值為 ' + bounds[2] + '。';
+    }
+  }
+
+  function surfaceTranslation(key, page, original) {
+    const translation = page.surface?.get(key) ?? page.billing?.get(key) ?? page.appEmpty?.get(key);
+    if (translation || !page.rate || !page.surface) return translation;
+    return rateMetadata(original, page.surface);
   }
 
   function translated(value, translation) {
@@ -524,7 +661,7 @@ Import projects|匯入專案|导入项目
     const key = normalize(original);
     const primary = page.dictionary?.get(key);
     const secondary = page.workspaceDictionary?.get(key);
-    const surface = surfaceTranslation(key, page);
+    const surface = surfaceTranslation(key, page, original);
     const metadata = page.prompt && page.dictionary ? modelMetadata(key) : undefined;
     let translation;
     let headingPart;
@@ -560,7 +697,7 @@ Import projects|匯入專案|导入项目
       const key = normalize(original);
       const primary = page.dictionary?.get(key);
       const secondary = page.workspaceDictionary?.get(key);
-      const surface = surfaceTranslation(key, page);
+      const surface = surfaceTranslation(key, page, original);
       let translation;
       if ((primary || secondary || surface) && !element.closest(dynamicLink)) {
         const editable = element.closest(editor);
@@ -664,13 +801,21 @@ Import projects|匯入專案|导入项目
       const history = /^\/(?:prompts\/?$|prompts\/history(?:\/|$)|history(?:\/|$)|library(?:\/|$))/.test(path);
       const prompt = /^\/prompts\//.test(path) && !history;
       const api = /^\/(?:api-keys|apikey|projects)(?:\/|$)/.test(path);
-      const workspace = apps || history || prompt || api || /^\/usage(?:\/|$)/.test(path);
-      const scope = apps ? appsDictionary : history ? historyDictionary : prompt ? promptDictionary : api ? apiDictionary : undefined;
+      const rate = /^\/(?:rate-limit|rate-limits)(?:\/|$)/.test(path);
+      const workspace = apps || history || prompt || api || rate || /^\/usage(?:\/|$)/.test(path);
+      let scope;
+      if (apps) scope = appsDictionary;
+      else if (history) scope = historyDictionary;
+      else if (prompt) scope = promptDictionary;
+      else if (api) scope = apiDictionary;
+      else if (rate) scope = rateDictionary;
       const page = {
         apps,
         prompt,
+        rate,
         surface: scope?.[locale],
         billing: workspace ? billingDictionary[locale] : undefined,
+        appEmpty: workspace ? appEmptyDictionary[locale] : undefined,
         dictionary: supported ? dictionaries[locale] : undefined,
         workspaceDictionary: workspace ? workspaceDictionaries[locale] : undefined,
         welcome: path === '/' || path === '/welcome',
