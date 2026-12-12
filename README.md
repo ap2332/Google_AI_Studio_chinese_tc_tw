@@ -1,19 +1,21 @@
-# Google AI Studio 中文介面
+# Google AI Studio Chinese Interface
 
-Google AI Studio 網頁版的使用者腳本，支援繁體中文（台灣）與簡體中文（中國）。適用於 [Tampermonkey](https://www.tampermonkey.net/) 與 [Violentmonkey](https://violentmonkey.github.io/)。
+[繁體中文（台灣）](README.zh-TW.md) · [简体中文（中国）](README.zh-CN.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Français](README.fr.md) · [Português (Brasil)](README.pt-BR.md) · [Русский](README.ru.md) · [Italiano](README.it.md) · [العربية](README.ar.md) · [Bahasa Indonesia](README.id.md) · [Tiếng Việt](README.vi.md) · [Türkçe](README.tr.md)
 
-## 安裝與切換語言
+A userscript for Google AI Studio on the web that supports Traditional Chinese (Taiwan) and Simplified Chinese (China). It works with [Tampermonkey](https://www.tampermonkey.net/) and [Violentmonkey](https://violentmonkey.github.io/).
 
-1. 安裝任一腳本管理器，再開啟 [安裝腳本](https://raw.githubusercontent.com/ap2332/Google_AI_Studio_chinese_tc_tw/main/google-ai-studio-zh.user.js) 並確認安裝。
-2. 開啟 [Google AI Studio](https://aistudio.google.com/)。已開啟的分頁在首次安裝後請重新整理。
-3. 在腳本管理器的擴充功能選單選擇 **繁體中文（台灣）**、**简体中文（中国）** 或 **原始介面 / 原始界面**。首次使用預設為繁體中文（台灣）。切換語言會立即生效，設定會保留供下次開啟時使用。
+## Installing and switching languages
 
-## 翻譯範圍
+1. Install either userscript manager, open [Install the script](https://raw.githubusercontent.com/ap2332/Google_AI_Studio_chinese_tc_tw/main/google-ai-studio-zh.user.js), and confirm installation.
+2. Open [Google AI Studio](https://aistudio.google.com/). Refresh any already-open tabs after the first installation.
+3. In the userscript manager’s extension menu, choose **繁體中文（台灣）** (Traditional Chinese), **简体中文（中国）** (Simplified Chinese), or **原始介面 / 原始界面** (Original interface). Traditional Chinese (Taiwan) is the initial default. Changes take effect immediately and are saved for next time.
 
-涵蓋首頁、導覽、模型試用區、模型選擇、執行設定、升級視窗、記錄、建構頁、應用程式、API 金鑰與速率限制頁面的常用標籤。透過本機詞表翻譯，提示詞、模型回覆、編輯器內容和程式碼維持原樣。Google 說明文件和字典未收錄的文字會顯示原文。腳本本身不發出網路請求。
+## Translation scope
 
-若遇到漏譯或用語問題，可在 Issues 提供頁面路徑和原始介面文字。
+The script covers common labels on the home page, navigation, model playground and picker, run settings, upgrade dialog, history, build page, apps, API keys, and rate limits. A local dictionary translates the interface; prompts, model responses, editor contents, and code stay untouched. Google documentation and strings not in the dictionary remain in the original language. The script itself makes no network requests.
 
-## 作者與授權
+For missing or awkward translations, report the page path and original interface text in Issues.
 
-由 ap2332 與 Codex 共同製作。本專案包含 AI 生成的程式碼與翻譯內容。自 v1.0.2 起採用 Apache 2.0 搭配 No Attribution 額外許可。授權全文見 [LICENSE.md](LICENSE.md)。
+## Authors and license
+
+Made by ap2332 with Codex. This project contains AI-generated code and translations. Since v1.0.2, it uses Apache 2.0 with the additional No Attribution permission. See [LICENSE.md](LICENSE.md) for the full terms.
