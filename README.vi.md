@@ -12,7 +12,7 @@ Tập lệnh người dùng cho Google AI Studio bản web, hỗ trợ tiếng T
 
 ## Phạm vi dịch
 
-Tập lệnh dịch các nhãn phổ biến trên trang chủ, thanh điều hướng, khu vực thử và chọn mô hình, cài đặt chạy, cửa sổ nâng cấp, lịch sử, trang xây dựng, ứng dụng, khóa API và giới hạn tần suất. Từ điển cục bộ dịch giao diện nhưng không thay đổi câu lệnh, phản hồi của mô hình, nội dung trình soạn thảo hay mã. Tài liệu Google và những chuỗi không có trong từ điển giữ nguyên ngôn ngữ gốc. Tập lệnh không gửi yêu cầu qua mạng.
+Tập lệnh dịch các nhãn phổ biến trên trang chủ, thanh điều hướng, khu vực thử và chọn mô hình, cài đặt chạy, cửa sổ nâng cấp, lịch sử, trang xây dựng, ứng dụng, khóa API và giới hạn tần suất. Từ điển cục bộ dịch giao diện nhưng không thay đổi câu lệnh, phản hồi của mô hình, nội dung trình soạn thảo hay mã. Nội dung bài viết trong tài liệu Google và những chuỗi không có trong từ điển giữ nguyên ngôn ngữ gốc. Tập lệnh không gửi yêu cầu qua mạng.
 
 Nếu phát hiện mục chưa dịch hoặc cách diễn đạt chưa phù hợp, hãy cung cấp đường dẫn trang và văn bản giao diện gốc trong Issues.
 

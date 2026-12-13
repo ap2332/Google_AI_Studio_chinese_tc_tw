@@ -12,7 +12,7 @@ Un script de usuario para la versión web de Google AI Studio en chino tradicion
 
 ## Qué se traduce
 
-Incluye etiquetas habituales de inicio, navegación, área de pruebas y selector de modelos, ajustes de ejecución, ventana de actualización, historial, página de creación, aplicaciones, claves de API y límites de frecuencia. El diccionario local traduce la interfaz, sin cambiar indicaciones, respuestas del modelo, contenido del editor ni código. La documentación de Google y las cadenas ausentes del diccionario conservan el idioma original. El script no realiza peticiones de red.
+Incluye etiquetas habituales de inicio, navegación, área de pruebas y selector de modelos, ajustes de ejecución, ventana de actualización, historial, página de creación, aplicaciones, claves de API y límites de frecuencia. El diccionario local traduce la interfaz, sin cambiar indicaciones, respuestas del modelo, contenido del editor ni código. El contenido de los artículos de Google y las cadenas ausentes del diccionario conservan el idioma original. El script no realiza peticiones de red.
 
 Si falta una traducción o detectas un problema de redacción, indica en Issues la ruta de la página y el texto original de la interfaz.
 

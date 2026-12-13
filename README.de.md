@@ -12,7 +12,7 @@ Ein Userscript für die Webversion von Google AI Studio mit traditionellem Chine
 
 ## Umfang der Übersetzung
 
-Übersetzt werden gängige Bezeichnungen auf der Startseite, in der Navigation, im Modell-Playground und in der Modellauswahl, in Ausführungseinstellungen und Upgrade-Dialog, im Verlauf, auf der Build-Seite, bei Apps, API-Schlüsseln und Ratenlimits. Ein lokales Wörterbuch übersetzt die Oberfläche; Prompts, Modellantworten, Editorinhalte und Code bleiben unverändert. Google-Hilfetexte und nicht erfasste Begriffe bleiben im Original. Das Skript selbst stellt keine Netzwerkanfragen.
+Übersetzt werden gängige Bezeichnungen auf der Startseite, in der Navigation, im Modell-Playground und in der Modellauswahl, in Ausführungseinstellungen und Upgrade-Dialog, im Verlauf, auf der Build-Seite, bei Apps, API-Schlüsseln und Ratenlimits. Ein lokales Wörterbuch übersetzt die Oberfläche; Prompts, Modellantworten, Editorinhalte und Code bleiben unverändert. Die Artikeltexte der Google-Dokumentation und nicht erfasste Begriffe bleiben im Original. Das Skript selbst stellt keine Netzwerkanfragen.
 
 Melde fehlende oder unpassende Übersetzungen in Issues mit dem Seitenpfad und dem Originaltext.
 

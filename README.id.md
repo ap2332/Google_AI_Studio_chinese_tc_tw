@@ -12,7 +12,7 @@ Skrip pengguna untuk Google AI Studio versi web dengan dukungan bahasa Tionghoa 
 
 ## Cakupan terjemahan
 
-Mencakup label umum pada beranda, navigasi, ruang uji dan pemilih model, pengaturan eksekusi, dialog upgrade, riwayat, halaman pembangunan, aplikasi, kunci API, serta batas laju. Kamus lokal menerjemahkan antarmuka tanpa mengubah prompt, jawaban model, isi editor, atau kode. Dokumentasi Google dan teks yang tidak tercantum dalam kamus tetap dalam bahasa aslinya. Skrip tidak mengirim permintaan jaringan.
+Mencakup label umum pada beranda, navigasi, ruang uji dan pemilih model, pengaturan eksekusi, dialog upgrade, riwayat, halaman pembangunan, aplikasi, kunci API, serta batas laju. Kamus lokal menerjemahkan antarmuka tanpa mengubah prompt, jawaban model, isi editor, atau kode. Isi artikel dokumentasi Google dan teks yang tidak tercantum dalam kamus tetap dalam bahasa aslinya. Skrip tidak mengirim permintaan jaringan.
 
 Untuk terjemahan yang hilang atau kurang tepat, cantumkan jalur halaman dan teks asli antarmuka di Issues.
 

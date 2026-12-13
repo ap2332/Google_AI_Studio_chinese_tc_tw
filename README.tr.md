@@ -12,7 +12,7 @@ Google AI Studio’nun web sürümü için Geleneksel Çince (Tayvan) ve Basitle
 
 ## Çeviri kapsamı
 
-Ana sayfa, gezinme, model deneme alanı ve seçimi, çalıştırma ayarları, yükseltme penceresi, geçmiş, oluşturma sayfası, uygulamalar, API anahtarları ve hız sınırlarındaki yaygın etiketler çevrilir. Yerel sözlük arayüzü çevirir; istemler, model yanıtları, düzenleyici içeriği ve kod değişmez. Google belgeleri ve sözlükte bulunmayan metinler özgün dilinde kalır. Betiğin kendisi ağ isteği göndermez.
+Ana sayfa, gezinme, model deneme alanı ve seçimi, çalıştırma ayarları, yükseltme penceresi, geçmiş, oluşturma sayfası, uygulamalar, API anahtarları ve hız sınırlarındaki yaygın etiketler çevrilir. Yerel sözlük arayüzü çevirir; istemler, model yanıtları, düzenleyici içeriği ve kod değişmez. Google belgelerinin ana metni ve sözlükte bulunmayan metinler özgün dilinde kalır. Betiğin kendisi ağ isteği göndermez.
 
 Eksik çevirileri veya ifade sorunlarını sayfa yolu ve orijinal arayüz metniyle birlikte Issues bölümünde bildir.
 

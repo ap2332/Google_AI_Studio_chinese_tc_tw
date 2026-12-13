@@ -12,7 +12,7 @@ Uno script utente per la versione web di Google AI Studio con cinese tradizional
 
 ## Ambito della traduzione
 
-Copre le etichette comuni di pagina iniziale, navigazione, area di prova e selettore dei modelli, impostazioni di esecuzione, finestra di upgrade, cronologia, pagina di creazione, app, chiavi API e limiti di frequenza. Un dizionario locale traduce l’interfaccia senza modificare prompt, risposte dei modelli, contenuto dell’editor o codice. La documentazione Google e le stringhe assenti dal dizionario rimangono nella lingua originale. Lo script non invia richieste di rete.
+Copre le etichette comuni di pagina iniziale, navigazione, area di prova e selettore dei modelli, impostazioni di esecuzione, finestra di upgrade, cronologia, pagina di creazione, app, chiavi API e limiti di frequenza. Un dizionario locale traduce l’interfaccia senza modificare prompt, risposte dei modelli, contenuto dell’editor o codice. Il testo degli articoli della documentazione Google e le stringhe assenti dal dizionario rimangono nella lingua originale. Lo script non invia richieste di rete.
 
 Per segnalare traduzioni mancanti o poco chiare, indica in Issues il percorso della pagina e il testo originale dell’interfaccia.
 

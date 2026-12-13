@@ -12,7 +12,7 @@ Um script de usuário para a versão web do Google AI Studio com chinês tradici
 
 ## Escopo da tradução
 
-O script abrange rótulos comuns da página inicial, navegação, área de testes e seletor de modelos, configurações de execução, janela de upgrade, histórico, página de criação, apps, chaves de API e limites de taxa. Um dicionário local traduz a interface sem alterar prompts, respostas de modelos, conteúdo do editor ou código. A documentação do Google e os textos fora do dicionário permanecem no idioma original. O script não faz solicitações de rede.
+O script abrange rótulos comuns da página inicial, navegação, área de testes e seletor de modelos, configurações de execução, janela de upgrade, histórico, página de criação, apps, chaves de API e limites de taxa. Um dicionário local traduz a interface sem alterar prompts, respostas de modelos, conteúdo do editor ou código. O conteúdo dos artigos da documentação do Google e os textos fora do dicionário permanecem no idioma original. O script não faz solicitações de rede.
 
 Para comunicar uma tradução ausente ou inadequada, informe em Issues o caminho da página e o texto original da interface.
 

@@ -12,7 +12,7 @@ A userscript for Google AI Studio on the web that supports Traditional Chinese (
 
 ## Translation scope
 
-The script covers common labels on the home page, navigation, model playground and picker, run settings, upgrade dialog, history, build page, apps, API keys, and rate limits. A local dictionary translates the interface; prompts, model responses, editor contents, and code stay untouched. Google documentation and strings not in the dictionary remain in the original language. The script itself makes no network requests.
+The script covers common labels on the home page, navigation, model playground and picker, run settings, upgrade dialog, history, build page, apps, API keys, and rate limits. A local dictionary translates the interface; prompts, model responses, editor contents, and code stay untouched. It also covers announcements, account and attachment menus, quick commands, dashboards, and documentation navigation. Google documentation articles and strings not in the dictionary remain in the original language. The script itself makes no network requests.
 
 For missing or awkward translations, report the page path and original interface text in Issues.
 
