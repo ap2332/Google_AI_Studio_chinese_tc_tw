@@ -6,7 +6,7 @@
 // @description  將 Google AI Studio 常用介面翻譯成繁體中文（台灣）或簡體中文（中國）。
 // @description:zh-CN 将 Google AI Studio 常用界面翻译成繁体中文（台湾）或简体中文（中国）。
 // @author       ap2332 & Codex
-// @license      Apache-2.0 with No Attribution additional permission
+// @license      MIT-0 OR 0BSD
 // @homepageURL  https://github.com/ap2332/Google_AI_Studio_chinese_tc_tw
 // @supportURL   https://github.com/ap2332/Google_AI_Studio_chinese_tc_tw/issues
 // @downloadURL  https://raw.githubusercontent.com/ap2332/Google_AI_Studio_chinese_tc_tw/main/google-ai-studio-zh.user.js
@@ -19,7 +19,7 @@
 // @grant        GM_registerMenuCommand
 // ==/UserScript==
 
-// Licensed under Apache 2.0 with the No Attribution additional permission.
+// Licensed under MIT-0 OR 0BSD. See LICENSE.md.
 // https://github.com/ap2332/Google_AI_Studio_chinese_tc_tw/blob/main/LICENSE.md
 
 (() => {
