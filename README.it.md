@@ -18,4 +18,4 @@ Per segnalare traduzioni mancanti o poco chiare, indica in Issues il percorso de
 
 ## Autori e licenza
 
-Realizzato da ap2332 con Codex. Il progetto contiene codice e traduzioni generati dall’IA. Dalla v1.0.2 usa Apache 2.0 con il permesso aggiuntivo No Attribution. Il testo completo è in [LICENSE.md](LICENSE.md).
+Realizzato da ap2332 con Codex. Il progetto contiene codice e traduzioni generati dall’IA. Il materiale originale del progetto è distribuito con [MIT-0 OR 0BSD](LICENSE.md), a scelta.

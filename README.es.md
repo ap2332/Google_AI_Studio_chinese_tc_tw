@@ -18,4 +18,4 @@ Si falta una traducción o detectas un problema de redacción, indica en Issues 
 
 ## Autoría y licencia
 
-Creado por ap2332 con Codex. Contiene código y traducciones generados por IA. Desde v1.0.2 se aplica Apache 2.0 con el permiso adicional No Attribution. Los términos completos figuran en [LICENSE.md](LICENSE.md).
+Creado por ap2332 con Codex. Contiene código y traducciones generados por IA. El material original del proyecto se ofrece bajo [MIT-0 OR 0BSD](LICENSE.md), a tu elección.

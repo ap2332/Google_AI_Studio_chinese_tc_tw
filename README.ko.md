@@ -18,4 +18,4 @@ Google AI Studio 웹 버전의 사용자 스크립트로, 중국어 번체(대�
 
 ## 제작 및 라이선스
 
-ap2332와 Codex가 제작했습니다. AI로 생성한 코드와 번역이 포함됩니다. v1.0.2부터 No Attribution 추가 허가가 포함된 Apache 2.0을 적용합니다. 전체 조건은 [LICENSE.md](LICENSE.md)에 있습니다.
+ap2332와 Codex가 제작했습니다. AI로 생성한 코드와 번역이 포함됩니다. 프로젝트의 자체 제작 부분에는 [MIT-0 OR 0BSD](LICENSE.md) 중 하나를 선택해 적용할 수 있습니다.

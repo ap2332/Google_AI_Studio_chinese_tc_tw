@@ -18,4 +18,4 @@ For missing or awkward translations, report the page path and original interface
 
 ## Authors and license
 
-Made by ap2332 with Codex. This project contains AI-generated code and translations. Since v1.0.2, it uses Apache 2.0 with the additional No Attribution permission. See [LICENSE.md](LICENSE.md) for the full terms.
+Made by ap2332 with Codex. This project contains AI-generated code and translations. The original project material is licensed under your choice of [MIT-0 OR 0BSD](LICENSE.md).

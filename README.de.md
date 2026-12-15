@@ -18,4 +18,4 @@ Melde fehlende oder unpassende Übersetzungen in Issues mit dem Seitenpfad und d
 
 ## Urheberschaft und Lizenz
 
-Erstellt von ap2332 mit Codex. Enthält KI-generierten Code und Übersetzungen. Ab v1.0.2 gilt Apache 2.0 mit der zusätzlichen Erlaubnis No Attribution. Die vollständigen Bedingungen stehen in [LICENSE.md](LICENSE.md).
+Erstellt von ap2332 mit Codex. Enthält KI-generierten Code und Übersetzungen. Die eigenen Projektinhalte stehen wahlweise unter [MIT-0 OR 0BSD](LICENSE.md).

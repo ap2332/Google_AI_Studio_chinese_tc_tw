@@ -18,4 +18,4 @@ Google AI Studio のウェブ版を繁体字中国語（台湾）と簡体字中
 
 ## 作者とライセンス
 
-ap2332 と Codex が制作しました。AI で生成されたコードと翻訳を含み、v1.0.2 以降は No Attribution の追加許可を伴う Apache 2.0 を採用しています。全文は [LICENSE.md](LICENSE.md) を参照してください。
+ap2332 と Codex が制作しました。AI で生成されたコードと翻訳を含みます。 このプロジェクトのオリジナル部分は、[MIT-0 OR 0BSD](LICENSE.md) のいずれかを選んで利用できます。

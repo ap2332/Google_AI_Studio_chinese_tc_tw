@@ -18,4 +18,4 @@ Untuk terjemahan yang hilang atau kurang tepat, cantumkan jalur halaman dan teks
 
 ## Pembuat dan lisensi
 
-Dibuat oleh ap2332 bersama Codex. Proyek ini memuat kode dan terjemahan buatan AI. Sejak v1.0.2, proyek menggunakan Apache 2.0 dengan izin tambahan No Attribution. Lihat [LICENSE.md](LICENSE.md) untuk ketentuan lengkap.
+Dibuat oleh ap2332 bersama Codex. Proyek ini memuat kode dan terjemahan buatan AI. Materi asli proyek ini dilisensikan dengan pilihan [MIT-0 OR 0BSD](LICENSE.md).
