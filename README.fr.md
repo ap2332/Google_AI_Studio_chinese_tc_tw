@@ -18,4 +18,4 @@ Signalez toute traduction manquante ou maladroite dans Issues en indiquant le ch
 
 ## Auteurs et licence
 
-Réalisé par ap2332 avec Codex. Le projet contient du code et des traductions générés par IA. Le contenu original du projet est proposé sous [MIT-0 OR 0BSD](LICENSE.md), au choix.
+Réalisé par ap2332 avec Codex. Le projet contient du code et des traductions générés par IA. Le contenu original du projet est proposé sous [MIT-0](LICENSE-mit-0.md) OR [0BSD](LICENSE-0bsd.md), au choix.

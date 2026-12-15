@@ -18,4 +18,4 @@ Google AI Studio 網頁版的使用者腳本，支援繁體中文（台灣）與
 
 ## 作者與授權
 
-由 ap2332 與 Codex 共同製作。本專案包含 AI 生成的程式碼與翻譯內容。 本專案的原創內容採雙授權，可擇一使用：[MIT-0 OR 0BSD](LICENSE.md)。
+由 ap2332 與 Codex 共同製作。本專案包含 AI 生成的程式碼與翻譯內容。 本專案的原創內容採雙授權，可擇一使用：[MIT-0](LICENSE-mit-0.md) OR [0BSD](LICENSE-0bsd.md)。

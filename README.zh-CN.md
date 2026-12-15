@@ -18,4 +18,4 @@
 
 ## 作者与许可
 
-由 ap2332 与 Codex 共同制作。项目包含 AI 生成的代码和翻译。 本项目的原创内容采用双重许可，你可以任选其一：[MIT-0 OR 0BSD](LICENSE.md)。
+由 ap2332 与 Codex 共同制作。项目包含 AI 生成的代码和翻译。 本项目的原创内容采用双重许可，你可以任选其一：[MIT-0](LICENSE-mit-0.md) OR [0BSD](LICENSE-0bsd.md)。

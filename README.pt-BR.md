@@ -18,4 +18,4 @@ Para comunicar uma tradução ausente ou inadequada, informe em Issues o caminho
 
 ## Autoria e licença
 
-Criado por ap2332 com Codex. O projeto inclui código e traduções gerados por IA. O material original do projeto está disponível sob [MIT-0 OR 0BSD](LICENSE.md), à sua escolha.
+Criado por ap2332 com Codex. O projeto inclui código e traduções gerados por IA. O material original do projeto está disponível sob [MIT-0](LICENSE-mit-0.md) OR [0BSD](LICENSE-0bsd.md), à sua escolha.

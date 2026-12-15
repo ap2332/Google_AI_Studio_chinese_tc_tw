@@ -19,8 +19,9 @@
 // @grant        GM_registerMenuCommand
 // ==/UserScript==
 
-// Licensed under MIT-0 OR 0BSD. See LICENSE.md.
-// https://github.com/ap2332/Google_AI_Studio_chinese_tc_tw/blob/main/LICENSE.md
+// Licensed under MIT-0 OR 0BSD. See LICENSE-mit-0.md or LICENSE-0bsd.md.
+// https://github.com/ap2332/Google_AI_Studio_chinese_tc_tw/blob/main/LICENSE-mit-0.md
+// https://github.com/ap2332/Google_AI_Studio_chinese_tc_tw/blob/main/LICENSE-0bsd.md
 
 (() => {
   'use strict';

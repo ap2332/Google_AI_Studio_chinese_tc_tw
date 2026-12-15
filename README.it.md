@@ -18,4 +18,4 @@ Per segnalare traduzioni mancanti o poco chiare, indica in Issues il percorso de
 
 ## Autori e licenza
 
-Realizzato da ap2332 con Codex. Il progetto contiene codice e traduzioni generati dall’IA. Il materiale originale del progetto è distribuito con [MIT-0 OR 0BSD](LICENSE.md), a scelta.
+Realizzato da ap2332 con Codex. Il progetto contiene codice e traduzioni generati dall’IA. Il materiale originale del progetto è distribuito con [MIT-0](LICENSE-mit-0.md) OR [0BSD](LICENSE-0bsd.md), a scelta.

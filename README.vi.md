@@ -18,4 +18,4 @@ Nếu phát hiện mục chưa dịch hoặc cách diễn đạt chưa phù hợ
 
 ## Tác giả và giấy phép
 
-Do ap2332 cùng Codex thực hiện. Dự án có mã và bản dịch do AI tạo. Nội dung gốc của dự án được cấp phép theo một trong hai giấy phép: [MIT-0 OR 0BSD](LICENSE.md).
+Do ap2332 cùng Codex thực hiện. Dự án có mã và bản dịch do AI tạo. Nội dung gốc của dự án được cấp phép theo một trong hai giấy phép: [MIT-0](LICENSE-mit-0.md) OR [0BSD](LICENSE-0bsd.md).

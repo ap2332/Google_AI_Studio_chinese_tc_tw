@@ -18,4 +18,4 @@ Eksik çevirileri veya ifade sorunlarını sayfa yolu ve orijinal arayüz metniy
 
 ## Yazarlar ve lisans
 
-ap2332 ile Codex tarafından hazırlandı. Proje yapay zekâ ile üretilmiş kod ve çeviriler içerir. Projenin özgün içeriği için [MIT-0 OR 0BSD](LICENSE.md) lisanslarından birini seçebilirsiniz.
+ap2332 ile Codex tarafından hazırlandı. Proje yapay zekâ ile üretilmiş kod ve çeviriler içerir. Projenin özgün içeriği için [MIT-0](LICENSE-mit-0.md) OR [0BSD](LICENSE-0bsd.md) lisanslarından birini seçebilirsiniz.

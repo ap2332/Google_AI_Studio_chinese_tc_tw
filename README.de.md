@@ -18,4 +18,4 @@ Melde fehlende oder unpassende Übersetzungen in Issues mit dem Seitenpfad und d
 
 ## Urheberschaft und Lizenz
 
-Erstellt von ap2332 mit Codex. Enthält KI-generierten Code und Übersetzungen. Die eigenen Projektinhalte stehen wahlweise unter [MIT-0 OR 0BSD](LICENSE.md).
+Erstellt von ap2332 mit Codex. Enthält KI-generierten Code und Übersetzungen. Die eigenen Projektinhalte stehen wahlweise unter [MIT-0](LICENSE-mit-0.md) OR [0BSD](LICENSE-0bsd.md).

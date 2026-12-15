@@ -18,4 +18,4 @@ Untuk terjemahan yang hilang atau kurang tepat, cantumkan jalur halaman dan teks
 
 ## Pembuat dan lisensi
 
-Dibuat oleh ap2332 bersama Codex. Proyek ini memuat kode dan terjemahan buatan AI. Materi asli proyek ini dilisensikan dengan pilihan [MIT-0 OR 0BSD](LICENSE.md).
+Dibuat oleh ap2332 bersama Codex. Proyek ini memuat kode dan terjemahan buatan AI. Materi asli proyek ini dilisensikan dengan pilihan [MIT-0](LICENSE-mit-0.md) OR [0BSD](LICENSE-0bsd.md).
